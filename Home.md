@@ -8,12 +8,12 @@ Here's our current roadmap, we'll update this board on each feature we implement
 
 ### Overall / Общие
 - [x] Centralized filesystem / Централизованная файловая система
-- [ ] Editor file notification system / Система файлового оповещения редактора и инспектора
+- [ ] **Editor file notification system / Система файлового оповещения редактора и инспектора**
 - [ ] File creation in inspector / Создание файлов в инспекторе
 - [x] Directory creation in inspectop / Создание директорий в инспекторе
-- [ ] Entry rename dialog with changes broadcasting / Диалог переименовывания записи с оповещением файловой системы
-- [ ] Entry copy and paste - again, with notification / Копирование и вставка записей, опять же с оповещением
-- [ ] Project rescan after main window minimization / Рескан проекта после разворачивания окна
+- [ ] **Entry rename dialog with changes broadcasting / Диалог переименовывания записи с оповещением файловой системы**
+- [ ] **Entry copy and paste - again, with notification / Копирование и вставка записей, опять же с оповещением**
+- [ ] **Project rescan after main window minimization / Рескан проекта после разворачивания окна**
 - [ ] Main window menu / Меню главного окна
 
 ### Skybox editor / Редактор скайбоксов
