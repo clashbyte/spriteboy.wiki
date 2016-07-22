@@ -1,6 +1,7 @@
 # Roadmap
 
 Here's our current roadmap, we'll update this board on each feature we implement. Current features that we are working on are marked with bold.
+
 На данной странице вы найдёте наш список-роудмап, который будет обновляться по мене добавления новых фич. Задачи, над которыми сейчас ведется работа, выделены жирным.
 
 ## Short-time tasks / Кратковременные задачи
