@@ -9,7 +9,7 @@ Here's our current roadmap, we'll update this board on each feature we implement
 ### Overall / Общие
 - [x] Centralized filesystem / Централизованная файловая система
 - [x] Editor file notification system / Система файлового оповещения редактора и инспектора
-- [ ] File creation in inspector / Создание файлов в инспекторе
+- [ ] **File creation in inspector / Создание файлов в инспекторе**
 - [x] Directory creation in inspectop / Создание директорий в инспекторе
 - [x] Entry rename dialog with changes broadcasting / Диалог переименовывания записи с оповещением файловой системы
 - [ ] **Entry copy and paste - again, with notification / Копирование и вставка записей, опять же с оповещением**
