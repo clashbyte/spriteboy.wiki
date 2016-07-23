@@ -9,6 +9,7 @@ Here's our current roadmap, we'll update this board on each feature we implement
 ### Overall / Общие
 - [x] Centralized filesystem / Централизованная файловая система
 - [x] Editor file notification system / Система файлового оповещения редактора и инспектора
+- [ ] Color picker dialog / Диалог выбора цвета
 - [ ] **File creation in inspector / Создание файлов в инспекторе**
 - [x] Directory creation in inspectop / Создание директорий в инспекторе
 - [x] Entry rename dialog with changes broadcasting / Диалог переименовывания записи с оповещением файловой системы
